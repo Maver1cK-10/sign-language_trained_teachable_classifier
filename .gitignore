@@ -1,0 +1,38 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv*/
+env*/
+.venv*/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# ML model artifacts
+*.h5
+*.pkl
+*.onnx
+*.tflite
+model/
+checkpoints/
+*.zip
+
+# Teachable Machine exports
+*.tmv
+exports/
+
+# Data dirs
+data/
+datasets/

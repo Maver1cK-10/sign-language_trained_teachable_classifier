@@ -1,0 +1,9 @@
+0 Hello
+1 Thankyou
+2 Yes
+3 No
+4 Sad
+5 Please
+6 Peace
+7 Come Here
+8 Go away
